@@ -16,9 +16,9 @@
 - Get all replies for the tweet by the tweet's id 
     - GET: /api/tweets/:id/replies
 - Edit a reply 
-    - PUT: /api/replies/:id
+    - PUT: /api/reply/:id
 - Delete a reply 
-    - DELETE: /api/replies/:id
+    - DELETE: /api/reply/:id
 
 # Likes - partial
 - Like a tweet id
@@ -29,6 +29,6 @@
 
 # DM - partial
 - Allows sending user to send a direct message to receiving user
-    - POST: /api/user/:id/dm
+    - POST: /api/messages/:id
 - Receiving user can get direct message from sending user
-    - GET: /api/user/:id/dm
+    - GET: /api/messages
