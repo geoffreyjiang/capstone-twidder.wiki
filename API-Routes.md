@@ -13,7 +13,7 @@
 # Replies
 - Create a reply for a tweet based on the tweet's id 
     - POST: /api/tweets/:id
-- Get all reply for the tweet by the tweet's id 
+- Get all replies for the tweet by the tweet's id 
     - GET: /api/tweets/:id/replies
 - Edit a reply 
     - PUT: /api/replies/:id
@@ -22,9 +22,9 @@
 
 # Likes - partial
 - Like a tweet id
-    - POST: /api/tweet/:id
+    - POST: /api/tweets/:id
 - Unlike a tweet id
-    - Delete: /api/tweet/:id
+    - Delete: /api/tweets/:id
 
 
 # DM - partial
